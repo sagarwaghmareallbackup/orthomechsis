@@ -455,7 +455,7 @@ button:focus-visible {
   flex-wrap: wrap;
 }
 
-/* Right-side Charcoal & Orange Engineering Visual Card (TrackFit Snapshot) */
+/* Right-side Charcoal & Orange Engineering Visual Card (ClearStage Snapshot) */
 .snapshot-card {
   position: relative;
   background: linear-gradient(155deg, var(--om-charcoal) 0%, var(--om-charcoal-mid) 100%);
@@ -662,7 +662,7 @@ button:focus-visible {
   border-color: var(--om-orange-soft);
 }
 
-.service-card.featured-trackfit {
+.service-card.featured-clearstage {
   border: 1.5px solid var(--om-orange);
   box-shadow: 0 14px 36px rgba(255, 111, 0, 0.1);
 }
@@ -725,7 +725,7 @@ button:focus-visible {
   margin-bottom: 0;
 }
 
-.service-card.featured-trackfit .service-icon-wrap {
+.service-card.featured-clearstage .service-icon-wrap {
   background-color: var(--om-charcoal);
   border-color: var(--om-charcoal);
   color: var(--om-orange-light);
